@@ -1,0 +1,12 @@
+{
+  "name": "Weather Forecast & Alert Application",
+  "description": "A professional weather monitoring dashboard with real-time alerts for heatwaves, rain, and high wind, featuring interactive charts and city-based forecasting.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Weather Monitoring",
+    "Real-time Alerts",
+    "Data Visualization"
+  ]
+}
